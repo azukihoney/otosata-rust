@@ -1,0 +1,5 @@
+// exe に入れる資源(段階1a-4)。build.rs が embed-resource で RC.EXE に渡す。
+// 1 ICON: exe とトレイのアイコン(examples/make_icon.rs で作る)。
+// 1 24 : マニフェスト(24 = RT_MANIFEST、1 = 起動したプロセスに効く番号)。
+1 ICON "otosata.ico"
+1 24 "otosata.exe.manifest"

@@ -1,0 +1,6 @@
+target/
+data/
+logs/
+_checks/
+*.log
+/otosata.exe
